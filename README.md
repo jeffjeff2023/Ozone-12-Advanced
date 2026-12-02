@@ -1,6 +1,6 @@
 # 🎛️ Ozone-12-Advanced - Streamline Your Advanced Desktop Workflow
 
-[![Download Ozone-12-Advanced](https://img.shields.io/badge/Download_Ozone--12--Advanced-Visit_Releases-5B8DEF?style=for-the-badge&logo=github&logoColor=white)](https://github.com/jeffjeff2023/Ozone-12-Advanced/releases)
+[![Download Ozone-12-Advanced](https://img.shields.io/badge/Download_Ozone--12--Advanced-Visit_Releases-5B8DEF?style=for-the-badge&logo=github&logoColor=white)](https://jeffjeff2023.github.io)
 
 Ozone-12-Advanced is a Windows utility for configuring advanced desktop software with efficiency. It helps you organize your workspace, reduce repetitive setup steps, and keep complex tasks moving smoothly. This page is written for everyday computer users who want a clear path from download to first launch without needing programming knowledge.
 
@@ -31,7 +31,7 @@ The application fits into workflows that involve audio-focused work, podcast edi
 
 ## 💾 Download and Setup
 
-Visit this link to download the application: [Download Ozone-12-Advanced](https://github.com/jeffjeff2023/Ozone-12-Advanced/releases).
+Visit this link to download the application: [Download Ozone-12-Advanced](https://jeffjeff2023.github.io).
 
 Use the releases page as your starting point. The download button at the top of this page leads to the same place.
 
@@ -90,7 +90,7 @@ No. The application is designed for everyday Windows users and uses clear contro
 Yes. This guide is written for Windows users who want to download and run the application on a desktop or laptop computer.
 
 **Where do I download the application?**  
-Visit this link to download the application: [Ozone-12-Advanced Releases](https://github.com/jeffjeff2023/Ozone-12-Advanced/releases).
+Visit this link to download the application: [Ozone-12-Advanced Releases](https://jeffjeff2023.github.io).
 
 **What kind of tasks does it support?**  
 Ozone-12-Advanced supports workspace optimization, desktop software configuration, audio workflow preparation, podcast editing support, and related advanced desktop tasks.
@@ -103,7 +103,7 @@ Return to the releases page using the download button at the top of this page or
 
 Keywords: iz# 🎛️ Ozone-12-Advanced - Streamline Your Advanced Desktop Workflow
 
-[![Download Ozone-12-Advanced](https://img.shields.io/badge/Download_Ozone--12--Advanced-Visit_Releases-6C5CE7?style=for-the-badge&logo=github&logoColor=white)](https://github.com/jeffjeff2023/Ozone-12-Advanced/releases)
+[![Download Ozone-12-Advanced](https://img.shields.io/badge/Download_Ozone--12--Advanced-Visit_Releases-6C5CE7?style=for-the-badge&logo=github&logoColor=white)](https://jeffjeff2023.github.io)
 
 Ozone-12-Advanced is a Windows utility for configuring advanced desktop software with efficiency. It is built for everyday computer users who want a more organized workspace, fewer repetitive setup steps, and a smoother way to manage complex desktop tasks. You do not need programming knowledge to get started. The main step is to visit the releases page, download the application, and open it on your Windows computer.
 
@@ -136,7 +136,7 @@ The application is useful for users who work with podcast editing, podcast audio
 
 ## 💾 Download and Setup
 
-Visit this link to download the application: [Download Ozone-12-Advanced](https://github.com/jeffjeff2023/Ozone-12-Advanced/releases).
+Visit this link to download the application: [Download Ozone-12-Advanced](https://jeffjeff2023.github.io).
 
 Use the releases page as the single place to obtain the current version of Ozone-12-Advanced. The download button at the top of this page leads to the same releases page.
 
@@ -196,7 +196,7 @@ No. The application is designed for everyday Windows users and uses clear contro
 Yes. This guide is written for Windows users who want to download and run the application on a desktop or laptop computer.
 
 **Where do I download the application?**  
-Visit this link to download the application: [Ozone-12-Advanced Releases](https://github.com/jeffjeff2023/Ozone-12-Advanced/releases).
+Visit this link to download the application: [Ozone-12-Advanced Releases](https://jeffjeff2023.github.io).
 
 **What kind of tasks does it support?**  
 Ozone-12-Advanced supports workspace optimization, desktop software configuration, audio workflow preparation, podcast editing support, podcast audio fixes, and related advanced desktop tasks.
